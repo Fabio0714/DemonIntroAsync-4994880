@@ -1,0 +1,34 @@
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.exe
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.deps.json
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.runtimeconfig.json
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.dll
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.pdb
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.Form1.resources
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.AssemblyInfo.cs
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.dll
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\refint\DemonIntroAsync.dll
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.pdb
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.genruntimeconfig.cache
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\ref\DemonIntroAsync.dll
+C:\Users\Admin\Desktop\PRACTICA 12\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.Properties.Resources.resources
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.exe
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.deps.json
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.runtimeconfig.json
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.dll
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\bin\Debug\net8.0-windows\DemonIntroAsync.pdb
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.Form1.resources
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.Properties.Resources.resources
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.csproj.GenerateResource.cache
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.AssemblyInfoInputs.cache
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.AssemblyInfo.cs
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.csproj.CoreCompileInputs.cache
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.dll
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\refint\DemonIntroAsync.dll
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.pdb
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\DemonIntroAsync.genruntimeconfig.cache
+C:\Users\fabos\OneDrive\Desktop\DemonIntroAsync\DemonIntroAsync\obj\Debug\net8.0-windows\ref\DemonIntroAsync.dll
